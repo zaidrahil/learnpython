@@ -1,8 +1,8 @@
 # Learn Python
 
-A guided, beginner-friendly course built around short explanations, runnable examples, and practice. Follow the lessons in order; each page explains the idea, shows Python code, and gives exercises.
+A beginner-friendly course with explanations, runnable examples, and practice in a clear order. Start with the lessons below; each lesson introduces the idea, explains the syntax, and gives exercises.
 
-## Start the course
+## Course
 
 1. [Values, variables, and output](lessons/01-values-and-output.md)
 2. [Input, conversion, and operators](lessons/02-input-and-operators.md)
@@ -14,34 +14,14 @@ A guided, beginner-friendly course built around short explanations, runnable exa
 8. [Classes and objects](lessons/08-classes-and-objects.md)
 9. [Small projects](lessons/09-small-projects.md)
 
-## How to learn from each lesson
+Each page contains theory, explained code, common mistakes, and practice prompts. The old scripts and sample text files are preserved in [archive/original-practice](archive/original-practice/), grouped by topic. They are early snapshots, so use the lessons as the reliable starting point.
 
-Read the explanation, predict the output, then run the code. You can paste a code block into a new file such as `practice.py`, then run it with:
+## Run code
+
+Install Python 3 and check it with `python --version`. The course uses only the standard library. Copy a code block to a `.py` file and run it:
 
 ```bash
 python practice.py
 ```
 
-Examples using `input()` pause for you to type. Run file examples from the repository folder so relative paths resolve as expected.
-
-## Original practice files
-
-The original root-level practice scripts are kept as reference material and mapped to the course:
-
-| Course topic | Original files |
-|---|---|
-| Values and output | `var&datatype.py`, `comment&escapesequenece.py` |
-| Input and operators | `inputi.py`, `typecasting.py`, `operators_demo.py` |
-| Conditions | `condition.py`, `condtionalstate.py` |
-| Loops and randomness | `loops.py`, `loopprob.py`, `day4.py`, `day5.py` |
-| Strings and collections | `stringengenergy.py`, `lists1.py`, `top.py`, `dictionary.py`, `sets.py` |
-| Functions and modules | `funtion.py`, `module.py`, `main.py` |
-| Files and errors | `io.py`, `exceptionhandling.py`, and the small text files |
-| Classes and objects | `oops.py`, `oops2.py` |
-| Project practice | `task.py`, `lovecalc.py`, `tutlegame.py`, `TRESUREHUNT.py` |
-
-These files record early experiments, so a few are incomplete or have rough edges. Use the numbered lessons as the clear, corrected learning path. `tutlegame.py` needs the optional `prettytable` package; the lessons themselves use only Python's standard library.
-
-## Setup
-
-Install Python 3 and check it with `python --version`. No third-party packages are needed for the lessons.
+Examples using `input()` wait for keyboard input. For archived file exercises, run from the relevant archive folder so the sample text files are in the working directory. The archived `tutlegame.py` example needs the optional `prettytable` package.
