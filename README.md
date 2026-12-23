@@ -1,43 +1,47 @@
 # Learn Python
 
-A beginner-friendly path through Python fundamentals, built from the original practice programs in this repository. Start with the concepts in order, run each example, and then try the exercises.
+A guided, beginner-friendly course built around short explanations, runnable examples, and practice. Follow the lessons in order; each page explains the idea, shows Python code, and gives exercises.
 
-## Learning path
+## Start the course
 
-1. **Values and expressions** — [types, variables, input, and operators](docs/01-values-and-expressions.md)
-2. **Decisions and repetition** — [conditions and loops](docs/02-control-flow.md)
-3. **Collections** — [strings, lists, dictionaries, and sets](docs/03-collections.md)
-4. **Reusable code** — [functions, modules, and exceptions](docs/04-functions-and-errors.md)
-5. **Files and small projects** — [file input/output and practice projects](docs/05-files-and-projects.md)
+1. [Values, variables, and output](lessons/01-values-and-output.md)
+2. [Input, conversion, and operators](lessons/02-input-and-operators.md)
+3. [Decisions with conditions](lessons/03-decisions.md)
+4. [Loops](lessons/04-loops.md)
+5. [Strings and collections](lessons/05-strings-and-collections.md)
+6. [Functions and modules](lessons/06-functions-and-modules.md)
+7. [Files and errors](lessons/07-files-and-errors.md)
+8. [Classes and objects](lessons/08-classes-and-objects.md)
+9. [Small projects](lessons/09-small-projects.md)
 
-## How to use the examples
+## How to learn from each lesson
 
-The root folder keeps the original short practice files. Use the guide to find a topic, read its explanation, then open the matching example listed there. Run a script with `python path/to/file.py`. Some examples ask for keyboard input or read/write text files; run those from the repository folder so relative file paths work.
+Read the explanation, predict the output, then run the code. You can paste a code block into a new file such as `practice.py`, then run it with:
 
-## Topic index
+```bash
+python practice.py
+```
 
-| Topic | Existing examples |
+Examples using `input()` pause for you to type. Run file examples from the repository folder so relative paths resolve as expected.
+
+## Original practice files
+
+The original root-level practice scripts are kept as reference material and mapped to the course:
+
+| Course topic | Original files |
 |---|---|
-| Variables, types, conversion | `var&datatype.py`, `typecasting.py`, `inputi.py` |
-| Operators | `operators_demo.py` |
+| Values and output | `var&datatype.py`, `comment&escapesequenece.py` |
+| Input and operators | `inputi.py`, `typecasting.py`, `operators_demo.py` |
 | Conditions | `condition.py`, `condtionalstate.py` |
-| Loops | `loops.py`, `loopprob.py`, `day4.py`, `day5.py` |
-| Collections | `lists1.py`, `dictionary.py`, `sets.py`, `stringengenergy.py` |
-| Functions and modules | `funtion.py`, `module.py` |
-| Errors and files | `exceptionhandling.py`, `io.py` |
-| Object-oriented programming | `oops.py`, `oops2.py` |
-| Projects | `tipcalc.py`, `lovecalc.py`, `tutlegame.py`, `TRESUREHUNT.py` |
+| Loops and randomness | `loops.py`, `loopprob.py`, `day4.py`, `day5.py` |
+| Strings and collections | `stringengenergy.py`, `lists1.py`, `top.py`, `dictionary.py`, `sets.py` |
+| Functions and modules | `funtion.py`, `module.py`, `main.py` |
+| Files and errors | `io.py`, `exceptionhandling.py`, and the small text files |
+| Classes and objects | `oops.py`, `oops2.py` |
+| Project practice | `task.py`, `lovecalc.py`, `tutlegame.py`, `TRESUREHUNT.py` |
+
+These files record early experiments, so a few are incomplete or have rough edges. Use the numbered lessons as the clear, corrected learning path. `tutlegame.py` needs the optional `prettytable` package; the lessons themselves use only Python's standard library.
 
 ## Setup
 
-Python 3 is enough for the standard-library lessons. No third-party packages are required. Check your installation with `python --version`.
-
-## Learning habits
-
-- Predict the output before running a program.
-- Change one value at a time and explain what changed.
-- Keep input, calculation, and output steps easy to distinguish.
-- Use descriptive names such as `total_price` instead of single letters once examples grow.
-- Treat project scripts as practice material: improve them after learning the concept, while keeping the original idea.
-
-See [docs](docs/) for explanations and small exercises.
+Install Python 3 and check it with `python --version`. No third-party packages are needed for the lessons.
